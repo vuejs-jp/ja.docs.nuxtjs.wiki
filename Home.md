@@ -1,0 +1,33 @@
+# Nuxt.js 公式ドキュメント日本語翻訳ガイド
+
+ようこそ！翻訳プロジェクトに貢献したい方は、以下の内容を一読のうえ、お願いします。
+
+## 貢献方法
+
+### Step 1. 翻訳対象 Issue を選択する
+
+1. [GitHub Issues](https://github.com/vuejs-jp/ja.docs.nuxtjs/issues) からアサインされていない Issue を選択します。
+1. 選択した Issue で「翻訳やります！」的なコメントで宣言します :raising_hand:（`vuejs/jp.docs.nuxtjs` のメンテナは、GitHub の assign 機能で self assign で OK）
+
+### Step 2. 翻訳する
+
+1. [nuxt/docs](https://github.com/nuxt/docs) リポジトリをフォークします
+1. npm パッケージをインスールします（Lint に必要です）: `npm install`
+1. master ブランチからトピックブランチを作成します
+1. 翻訳します
+1. 必要に応じて Lint します（git commit 時に自動でも実行されます）: `npm textlint:ja`, `npm textlint:ja:fix --dry-run`, `npm textlint:ja:fix`
+1. コミットして
+1. フォークした自分のリポジトリに Push します
+1. `nuxt/docs:master` ブランチに対してプルリクエストを送ります
+1. レビューで指摘事項があれば修正等の対応をします
+1. レビューで OK ならばマージされて内容がデプロイされてドキュメントに反映されます :tada:
+
+#### 補足）プルリクエストの作成について
+
+- プルリクエストのタイトルにプレフィックス `ja:` を付けてください
+- プルリクエスト冒頭でメンテナ @inouetakuya @potato4d @aytdm にメンションを飛ばしてください
+
+## 参考
+
+このドキュメントは [Vue.js 公式サイト日本語翻訳ガイド](https://github.com/vuejs/jp.vuejs.org/blob/lang-ja/CONTRIBUTING.md) を参考に作成しました。
+
