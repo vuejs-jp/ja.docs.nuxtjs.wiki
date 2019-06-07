@@ -25,11 +25,10 @@
 ### プルリクエストの作成について
 
 - プルリクエストのタイトルにプレフィックス `ja:` を付けてください
-- プルリクエスト冒頭でメンテナ @inouetakuya @potato4d @aytdm にメンションを飛ばしてください
+- プルリクエスト冒頭でメンテナ @inouetakuya @aytdm にメンションを飛ばしてください
 - `resolve https://github.com/vuejs-jp/ja.docs.nuxtjs/issues/xxx` といった形式で該当する Issue へのリンクを記載してください
   - このような形式でリンクを記載すると GitHub の機能により、プルリクエストがマージされたときに、対応する Issue がクローズされて助かります :pray:
 
 ## 参考
 
 このドキュメントは [Vue.js 公式サイト日本語翻訳ガイド](https://github.com/vuejs/jp.vuejs.org/blob/lang-ja/CONTRIBUTING.md) を参考に作成しました。
-
