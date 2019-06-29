@@ -15,7 +15,6 @@
 1. npm パッケージをインスールします（Lint に必要です）: `npm install`
 1. master ブランチからトピックブランチを作成します
 1. 翻訳します
-1. 必要に応じて Lint します（git commit 時に自動でも実行されます）: `npm textlint:ja`, `npm textlint:ja:fix --dry-run`, `npm textlint:ja:fix`
 1. コミットして
 1. フォークした自分のリポジトリに Push します
 1. `nuxt/docs:master` ブランチに対してプルリクエストを送ります
