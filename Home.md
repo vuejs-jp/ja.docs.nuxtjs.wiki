@@ -12,7 +12,7 @@
 ### Step 2. 翻訳する
 
 1. [nuxt/docs](https://github.com/nuxt/docs) リポジトリをフォークします
-1. npm パッケージをインスールします（Lint に必要です）: `npm install`
+1. npm パッケージをインストールします（Lint に必要です）: `npm install`
 1. master ブランチからトピックブランチを作成します
 1. 翻訳します
 1. コミットして
